@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+
+.nav {
+    background: black;
+    color: white;
+    padding: 15px;
+}
+
+.hero {
+    height: 90vh;
+    background: url("imgs/bgm\ img.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-text {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 30px 50px;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+.gallery img {
+    width: 100%;
+}
+
+.about {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.about-box {
+    max-width: 600px;
+    margin: auto;
+    background: #f4f4f4;
+    padding: 30px;
+    color: black;
+    border-radius: 10px;
+}
+
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background: #eee;
+}
+
+.contact-box {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+@media(max-width:768px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
